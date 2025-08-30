@@ -31,7 +31,7 @@ fn draw(tile_color: Color, is_tile: u16, x_coord: f32, y_coord: f32) {
 
 fn set_conf() -> Conf {
     Conf {
-        window_title: String::from("PONG ULTIMATE BALL OUT"),
+        window_title: String::from("TILE MAP"),
         window_width: (TILE_WIDTH * MAP_WIDTH) as i32,
         window_height: (TILE_HEIGHT * MAP_HEIGHT) as i32,
         ..Default::default()
